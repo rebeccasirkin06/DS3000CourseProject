@@ -1,0 +1,111 @@
+{
+    "selected_model": "XGBoost (tuned)",
+    "model_class": "XGBRegressor",
+    "model_file": "final_model.joblib",
+    "hyperparameters": {
+        "objective": "reg:squarederror",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": null,
+        "device": null,
+        "early_stopping_rounds": null,
+        "enable_categorical": true,
+        "eval_metric": null,
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.1,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 6,
+        "max_leaves": null,
+        "min_child_weight": null,
+        "missing": null,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 200,
+        "n_jobs": -1,
+        "num_parallel_tree": null,
+        "random_state": 42,
+        "reg_alpha": null,
+        "reg_lambda": null,
+        "sampling_method": null,
+        "scale_pos_weight": null,
+        "subsample": null,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": null
+    },
+    "preprocessing": {
+        "target": "SALE_PRC",
+        "dropped_columns": [
+            "SALE_PRC",
+            "PARCELNO"
+        ],
+        "input_features": [
+            "LATITUDE",
+            "LONGITUDE",
+            "LND_SQFOOT",
+            "TOT_LVG_AREA",
+            "SPEC_FEAT_VAL",
+            "RAIL_DIST",
+            "OCEAN_DIST",
+            "WATER_DIST",
+            "CNTR_DIST",
+            "SUBCNTR_DI",
+            "HWY_DIST",
+            "age",
+            "avno60plus",
+            "month_sold",
+            "structure_quality"
+        ],
+        "steps": [
+            "SimpleImputer(strategy='median')",
+            "StandardScaler()"
+        ],
+        "fitted_on": "training set only",
+        "target_scaling": "none"
+    },
+    "split": {
+        "method": "GroupShuffleSplit grouped by PARCELNO (60 / 20 / 20)",
+        "random_state": 42,
+        "n_train": 8357,
+        "n_val": 2784,
+        "n_test": 2791,
+        "train_fingerprint": "018dd3c265",
+        "val_fingerprint": "1963e13196",
+        "test_fingerprint": "a75e4d941e"
+    },
+    "validation_metrics": {
+        "RMSE": 86103.71758356804,
+        "MAE": 41883.76163736979,
+        "R2": 0.9191936196420822,
+        "train_RMSE": 30207.908677502615,
+        "parameters": 10444,
+        "train_time_ms": 341.40400000615045,
+        "predict_time_ms_validation_set": 2.1304500405676663
+    },
+    "selection_rule": {
+        "primary_metric": "lowest validation RMSE",
+        "tie_tolerance": 0.01,
+        "tie_break": [
+            "prediction time",
+            "parameter count"
+        ],
+        "test_set_used": false
+    },
+    "versions": {
+        "python": "3.14.5",
+        "scikit-learn": "1.9.1",
+        "numpy": "2.4.3",
+        "pandas": "3.0.6"
+    }
+}
