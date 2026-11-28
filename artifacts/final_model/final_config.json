@@ -90,8 +90,8 @@
         "R2": 0.9191936196420822,
         "train_RMSE": 30207.908677502615,
         "parameters": 10444,
-        "train_time_ms": 341.40400000615045,
-        "predict_time_ms_validation_set": 2.1304500405676663
+        "train_time_ms": 236.32649995852262,
+        "predict_time_ms_validation_set": 1.9574000034481287
     },
     "selection_rule": {
         "primary_metric": "lowest validation RMSE",
