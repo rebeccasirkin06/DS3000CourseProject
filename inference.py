@@ -1,5 +1,36 @@
-    return {'mean_ms': float(np.mean(times)), 'median_ms': float(np.median(times)),
-            'p95_ms': float(np.percentile(times, 95)), 'repeats': repeats}
+"""DS3000 Group 02: locked XGBoost inference on CPU.
+Run on laptop first, then on Pi with --reference laptop_results.json.
+"""
+import argparse
+import hashlib
+import json
+import platform
+import time
+from pathlib import Path
+
+import numpy as np
+import psutil
+import pandas as pd
+from scipy.io import arff
+import xgboost as xgb
+
+
+def preprocess(raw, medians, means, scales):
+    raw = np.asarray(raw, dtype=np.float64)
+    if raw.ndim != 2 or raw.shape[1] != len(medians) or np.isinf(raw).any():
+        raise ValueError('Expected a 2D array of raw features; NaN is allowed, infinity is not.')
+    return (np.where(np.isnan(raw), medians, raw) - means) / scales
+
+
+def benchmark(fn, repeats):
+    for _ in range(10):
+        fn()
+    times = []
+    for _ in range(repeats):
+        start = time.perf_counter_ns()
+        fn()
+        times.append((time.perf_counter_ns() - start) / 1e6)    
+        return {'mean_ms': float(np.mean(times)), 'median_ms': float(np.median(times)), 'p95_ms': float(np.percentile(times, 95)), 'repeats': repeats}
 
 
 def main():
