@@ -1,6 +1,6 @@
 {
     "locked": true,
-    "locked_at": "2026-11-30T14:21:06",
+    "locked_at": "2026-12-01T10:31:22",
     "selected_model": "XGBoost (tuned)",
     "stage": "Stage 2",
     "model_class": "XGBRegressor",
@@ -93,8 +93,8 @@
         "R2": 0.9191936196420822,
         "train_RMSE": 30207.908677502615,
         "parameters": 10444,
-        "train_time_ms": 239.34600001666695,
-        "predict_time_ms_validation_set": 1.9663499988382682
+        "train_time_ms": 406.4090000465512,
+        "predict_time_ms_validation_set": 3.577449999283999
     },
     "selection_rule": {
         "primary_metric": "lowest validation RMSE",
@@ -107,8 +107,8 @@
             "XGBoost (tuned)",
             "CNN optimized (Stage 3 HPO)",
             "Random Forest (100 trees)",
-            "CNN (best architecture)",
             "MLP optimized (Stage 3 HPO)",
+            "CNN (best architecture)",
             "MLP (One Hidden Layer (32))",
             "Decision Tree (depth 12)",
             "Decision Tree (unrestricted)",
@@ -118,7 +118,7 @@
     },
     "test_set_used": false,
     "file_sha256": {
-        "final_comparison_stage3.csv": "9d5aa69b7d333aa33b7f03675b920a49b222bcb4abeeab9069e0ce2b83c9757d",
+        "final_comparison_stage3.csv": "059a42195d8c9b2a891bde570bfaa63a67a771dc49ae4f622d81d78978fbaf7f",
         "final_model.joblib": "57d9e94cc7c58ddfd6560bccdb5d010e24427523480db13b3e1d79c62e826aaf",
         "final_model.npz": "17d648768aa80145d029d62a64a9bd29418b2477c64dd4b101fec67bf0b3eff5",
         "final_model_xgboost.json": "dbcd90e5c56df8c1180498407e2284def16ce5a39bafeffc00ec0a2f95db6546",
@@ -126,11 +126,11 @@
         "split_indices.json": "cb62f481b15cec3c7502c865dd5a64a2d95ebf8e734a4ed7e9db4a92e313acc8"
     },
     "versions": {
-        "python": "3.14.2",
+        "python": "3.14.5",
         "scikit-learn": "1.9.1",
         "xgboost": "3.4.1",
         "torch": "2.15.0+cpu",
-        "numpy": "2.5.4",
+        "numpy": "2.4.3",
         "pandas": "3.0.6"
     }
 }
