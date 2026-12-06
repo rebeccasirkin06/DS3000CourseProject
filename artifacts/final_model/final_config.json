@@ -90,8 +90,8 @@
         "R2": 0.9191936196420822,
         "train_RMSE": 30207.908677502615,
         "parameters": 10444,
-        "train_time_ms": 923.7122000195086,
-        "predict_time_ms_validation_set": 4.481450014282018
+        "train_time_ms": 255.18850001390092,
+        "predict_time_ms_validation_set": 1.764000000548549
     },
     "selection_rule": {
         "primary_metric": "lowest validation RMSE",
@@ -103,9 +103,9 @@
         "test_set_used": false
     },
     "versions": {
-        "python": "3.14.5",
+        "python": "3.14.2",
         "scikit-learn": "1.9.1",
-        "numpy": "2.4.3",
+        "numpy": "2.5.4",
         "pandas": "3.0.6"
     }
 }

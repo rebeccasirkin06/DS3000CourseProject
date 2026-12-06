@@ -6,7 +6,7 @@
     "validation_RMSE": 86103.71758356804,
     "validation_MAE": 41883.76163736979,
     "validation_R2": 0.9191936196420822,
-    "training_time_seconds": 0.3665778998984024,
-    "inference_time_seconds": 0.003574600093998015,
+    "training_time_seconds": 0.4280979000031948,
+    "inference_time_seconds": 0.004365900007542223,
     "random_state": 42
 }
