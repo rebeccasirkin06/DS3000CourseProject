@@ -8,7 +8,7 @@ The objective is to develop, evaluate, and compare machine learning models for p
 
 ## Final Project Notebook
 
-The authoritative notebook for assessment is [DS3000_Project_Group02-checkpoint_WORKING.ipynb](DS3000_Project_Group02-checkpoint_WORKING.ipynb).
+The authoritative notebook for assessment is [DS3000_Project_Group02.ipynb](DS3000_Project_Group02.ipynb).
 
 This notebook contains the complete project across all three stages, with final execution outputs, model comparisons, discussions, and deployment results. All other notebook versions are retained for historical reference only and are not intended for assessment.
 
@@ -72,7 +72,7 @@ python -m jupyterlab
 
 1. Ensure all required dependencies are installed.
 2. Ensure `miami2016.arff` is located in the repository root.
-3. Open `DS3000_Project_Group02-checkpoint_WORKING.ipynb`.
+3. Open `DS3000_Project_Group02.ipynb`.
 4. Restart the notebook kernel.
 5. Run all cells sequentially from top to bottom.
 6. Verify the final model comparison, test evaluation, and deployment checkpoint verification outputs.
@@ -85,7 +85,7 @@ Fixed random seeds are used to improve reproducibility, although neural network 
 
 ## Repository Structure
 
-- `DS3000_Project_Group02-checkpoint_WORKING.ipynb`: The authoritative final executed project notebook, containing all modelling, analysis, figures, discussions, and results.
+- `DS3000_Project_Group02.ipynb`: The authoritative final executed project notebook, containing all modelling, analysis, figures, discussions, and results.
 - `requirements.txt`: Python dependencies.
 - `data/README.md`: Dataset source and placement instructions.
 - `artifacts/`: Model checkpoints, configurations, and experimental results.
