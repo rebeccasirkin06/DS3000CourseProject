@@ -1,6 +1,6 @@
 {
     "locked": true,
-    "locked_at": "2026-12-03T01:05:12",
+    "locked_at": "2026-12-06T11:53:57",
     "selected_model": "XGBoost (tuned)",
     "stage": "Stage 2",
     "model_class": "XGBRegressor",
@@ -93,8 +93,8 @@
         "R2": 0.9191936196420822,
         "train_RMSE": 30207.908677502615,
         "parameters": 10444,
-        "train_time_ms": 254.22090000938624,
-        "predict_time_ms_validation_set": 1.6177999932551757
+        "train_time_ms": 362.27990011684597,
+        "predict_time_ms_validation_set": 1.959450077265501
     },
     "selection_rule": {
         "primary_metric": "lowest validation RMSE",
@@ -118,7 +118,7 @@
     },
     "test_set_used": false,
     "file_sha256": {
-        "final_comparison_stage3.csv": "8958ba860e9213918a95d2090796361679642eb80c67d388c5b1d65830224da4",
+        "final_comparison_stage3.csv": "d985ff7633bcfbe91d1791d48f0cca17b0210fb37277b3d324c7a57544f91081",
         "final_model.joblib": "57d9e94cc7c58ddfd6560bccdb5d010e24427523480db13b3e1d79c62e826aaf",
         "final_model.npz": "17d648768aa80145d029d62a64a9bd29418b2477c64dd4b101fec67bf0b3eff5",
         "final_model_xgboost.json": "dbcd90e5c56df8c1180498407e2284def16ce5a39bafeffc00ec0a2f95db6546",
@@ -126,11 +126,11 @@
         "split_indices.json": "cb62f481b15cec3c7502c865dd5a64a2d95ebf8e734a4ed7e9db4a92e313acc8"
     },
     "versions": {
-        "python": "3.14.2",
+        "python": "3.14.5",
         "scikit-learn": "1.9.1",
         "xgboost": "3.4.1",
         "torch": "2.15.0+cpu",
-        "numpy": "2.5.4",
+        "numpy": "2.4.3",
         "pandas": "3.0.6"
     }
 }
