@@ -13,7 +13,7 @@
 
 Download the dataset in ARFF format from the OpenML dataset page if it is not already available locally.
 
-Save the file as `miami2016.arff` in the root directory of the repository, alongside `DS3000_Project_Group02.ipynb`.
+Save the file as `miami2016.arff` in the root directory of the repository, alongside `DS3000_Project_Group02-checkpoint_WORKING.ipynb`.
 
 The notebook loads the dataset using a relative path.
 
